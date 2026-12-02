@@ -1,11 +1,82 @@
-# AccesShot 8.3.1.0 para Windows x64
+# AccesShot 8.3.1.0
 
-AccesShot organiza accesos a aplicaciones, direcciones web y etiquetas. El EXE autónomo permite ejecutar la aplicación desde su carpeta o instalarla para el usuario actual.
+[Español](README.md) · [English](README.en.md)
 
-FREE incluye creación y gestión de accesos, copias de seguridad y temas claro y oscuro. Para activar FREEMIUM, abre una función reservada a ese nivel, copia la solicitud y envíala por mensaje privado a @senek777 en TikTok. Introduce el código recibido en el mismo diálogo. FREEMIUM habilita el modo NEO, el escritorio extendido y la personalización básica de color. PRO se distribuye exclusivamente en Microsoft Store.
+![AccesShot](assets/social-preview.png)
 
-Descarga el [EXE para Windows x64](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.0/AccessShot-8.3.1.0-Windows-x64.exe) y su [archivo SHA-256](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.0/SHA256SUMS_v8.3.1.0.txt). Consulta las [notas de la versión](RELEASE_NOTES_8.3.1.0.md).
+**Tu PC a un clic y en tu idioma 🥷🏻**
 
-Para compilar desde estas fuentes, usa el SDK .NET 10 en Windows x64 y ejecuta `./scripts/Build-8.3.1.0-GitHub.ps1`. El estado local y las copias nuevas se protegen con DPAPI para el usuario y equipo actuales. El JSON legado se migra al leerlo. La restauración de copias protegidas normalmente requiere la misma cuenta y el mismo equipo.
+Aplicaciones, enlaces y etiquetas, organizados en un lienzo a medida de tus pantallas.
 
-[English](README.en.md) · [Licencia MIT](LICENSE) · [Avisos de terceros](THIRD_PARTY_NOTICES.md)
+AccesShot reúne programas, aplicaciones modernas de Windows y páginas web en un lienzo personalizable. Crea y organiza accesos, ajusta su aspecto y trabaja en español o inglés. La edición GitHub se descarga como un EXE autónomo: puedes ejecutarlo desde una carpeta o instalarlo para tu usuario actual.
+
+- 🖱️ Ten a mano tus aplicaciones y enlaces, con accesos que puedes editar y ordenar.
+- 🗂️ Organiza el lienzo con etiquetas, selección múltiple y copias de seguridad.
+- 🖥️ Usa el lienzo con la barra superior en la pantalla principal; FREEMIUM desbloquea el escritorio extendido.
+- 🎨 Elige tema claro u oscuro; FREEMIUM añade NEO y una paleta básica de 16 colores.
+
+**Windows 11 x64 · EXE autónomo · versión 8.3.1.0 · MIT**
+
+## Descargar e iniciar
+
+[Descargar AccesShot 8.3.1.0 (EXE para Windows x64)](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.0/AccessShot-8.3.1.0-Windows-x64.exe) · [SHA-256](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.0/SHA256SUMS_v8.3.1.0.txt) · [Release y notas](https://github.com/SenecaDPJ/AccesShot/releases/tag/v8.3.1.0)
+
+El EXE incluye el runtime y ofrece dos opciones: iniciar la aplicación desde su carpeta o instalarla para el usuario actual. No requiere una instalación para todos los usuarios.
+
+1. Descarga el EXE y, si quieres, comprueba su hash con el archivo SHA-256.
+2. Ábrelo y elige **Ejecutar** o **Instalar**.
+3. La aplicación inicia en FREE. Puedes solicitar el desbloqueo FREEMIUM desde una función reservada a ese nivel.
+
+## Funciones
+
+| Objeto | Forma | Familia de color |
+|---|---|---|
+| Aplicación | Rectángulo redondeado | Naranja |
+| Etiqueta | Cápsula | Magenta |
+| URL | Punta de flecha | Cian |
+
+- Añade aplicaciones clásicas, aplicaciones modernas de Windows y direcciones web; abre, edita y elimina sus accesos.
+- Mueve y redimensiona objetos, selecciona varios y recupera la última edición con **Ctrl + Z**.
+- Organiza elementos en el lienzo; FREE usa la barra superior en la pantalla principal.
+- Usa copias de seguridad y restaura tus datos; FREE conserva los elementos y preferencias avanzados para que sigan disponibles si cambias de nivel.
+- Cambia entre temas claro y oscuro y alterna entre las interfaces en español e inglés.
+- FREEMIUM añade el modo **NEO**, el **escritorio extendido** y la personalización básica de fondo y texto con una paleta de **16 colores**.
+- Las funciones **PRO** —como posiciones alternativas y plegables de la barra, SHOOT, perfiles de navegador y herramientas avanzadas de capas y giro— se ofrecen exclusivamente en Microsoft Store; el EXE de GitHub no las desbloquea.
+
+## De FREE a FREEMIUM
+
+El desbloqueo se solicita exclusivamente por mensaje privado en TikTok a [@senek777](https://www.tiktok.com/@senek777). El código firmado es único para la instalación que lo solicita.
+
+1. En AccesShot, abre una función marcada como **FREEMIUM** y copia la solicitud que muestra la aplicación.
+2. Envía por mensaje privado a [@senek777 en TikTok](https://www.tiktok.com/@senek777) el texto **ACCESSHOT** junto con el identificador de instalación copiado desde el diálogo.
+3. Pega en ese mismo diálogo el código recibido y pulsa **Activar**. El cambio a FREEMIUM se aplica en esa instalación y se conserva al volver a abrir la aplicación.
+
+La edición GitHub llega como FREE y puede desbloquear FREEMIUM mediante ese procedimiento. No se distribuye una edición PRO en GitHub.
+
+## Microsoft Store y PRO
+
+PRO estará disponible exclusivamente en Microsoft Store. Su ficha está **en certificación**; cuando se publique, sustituiremos esta URL de ejemplo por el enlace definitivo:
+
+**[AccesShot PRO en Microsoft Store — enlace pendiente de publicación](https://apps.microsoft.com/detail/REEMPLAZAR-CON-STORE-ID-PRO)**
+
+Los controles PRO de la edición GitHub informan de que esa función pertenece al canal Microsoft Store. Esta página enlazará a la ficha de PRO una vez publicada; la solicitud FREE/FREEMIUM sigue el procedimiento de TikTok descrito arriba.
+
+## Apps modernas de Windows
+
+En **CREAR → APLICACIÓN → Buscar apps de Windows…** puedes localizar aplicaciones modernas instaladas para tu usuario. También está disponible el selector de archivos para elegir aplicaciones clásicas.
+
+## Datos y privacidad
+
+La configuración y las copias nuevas se protegen con DPAPI para la cuenta de Windows y el equipo actuales. Los datos JSON de versiones anteriores se migran al leerlos; también puedes importar copias JSON conservando intacto el archivo de origen. Una copia protegida normalmente solo puede restaurarse con la misma cuenta y en el mismo equipo. Las copias personales pueden contener rutas y direcciones web: guárdalas en una ubicación privada y no las subas al repositorio.
+
+La aplicación inicia en español y permite cambiar a inglés. La selección se conserva para el usuario.
+
+## Estado del proyecto
+
+La versión **8.3.1.0** actualiza la distribución GitHub desde la 3.0: añade el EXE autónomo con ejecución o instalación por usuario, la edición FREE con desbloqueo FREEMIUM por código firmado, y protección de datos y copias con migración desde JSON legado. Consulta las [notas de la versión](RELEASE_NOTES_8.3.1.0.md) y el [historial de cambios](CHANGELOG.md).
+
+## Autoría y licencia
+
+© David De Prado · 2026 · [SenecaDPJ](https://github.com/SenecaDPJ) · Licencia [MIT](LICENSE).
+
+Proyecto independiente, sin afiliación con Microsoft ni WhatsApp. Consulta los [avisos de terceros](THIRD_PARTY_NOTICES.md).
