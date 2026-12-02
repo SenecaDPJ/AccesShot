@@ -1,5 +1,12 @@
 # AccesShot — Cambios
 
+## 8.3.1.0 — 2026-12-02
+
+- EXE autónomo para Windows 11 x64 con opción de instalación para el usuario.
+- Interfaz de la línea 8 y edición FREE con desbloqueo a FREEMIUM mediante código firmado por instalación.
+- FREEMIUM incluye modo NEO, escritorio extendido y personalización básica del color.
+- Protección DPAPI para el estado, el registro de deshacer y las copias nuevas, con importación de JSON legado.
+
 ## 3.0 — 2026-11-08
 - Selector de idioma español/inglés en la barra superior, entre MODOS y OPCIONES; la bandera indica el idioma activo.
 - Español es el idioma predeterminado. La elección manual se guarda en `%APPDATA%\AccessShot\language.json`.

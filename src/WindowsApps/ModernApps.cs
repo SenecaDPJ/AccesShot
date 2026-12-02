@@ -82,15 +82,21 @@ public static class WindowsAppsPicker {
   if(field==null)throw new MissingFieldException(o.GetType().FullName,n);
   return field.GetValue(o)!;
  }
- public static void Attach(object editContext,Func<string,string>? translate=null) {
+ public static void Attach(object editContext,Func<string,string>? translate=null) => Attach(editContext,translate,null);
+ public static void Attach(object editContext,Func<string,string>? translate,Action<Form>? preparePicker) {
   Func<string,string> t=translate??(value=>value);
   if(Convert.ToInt32(Field(editContext,"kind"))!=0)return;
   Form dialog=(Form)Field(editContext,"dialog");TextBox title=(TextBox)Field(editContext,"title"),target=(TextBox)Field(editContext,"target");
   object form=Field(editContext,"<>4__this");bool dark=(bool)Field(form,"dark");
-  var button=new Button {Text=t("Buscar apps de Windows…"),Left=105,Top=93,Width=380,Height=29,FlatStyle=FlatStyle.Flat,BackColor=Color.FromArgb(255,240,232),ForeColor=Color.FromArgb(145,55,9)};
-  button.FlatAppearance.BorderColor=Color.FromArgb(215,101,50);
+  Attach(dialog,title,target,dark,t,preparePicker);
+ }
+ public static void Attach(Form dialog,TextBox title,TextBox target,bool dark,Func<string,string>? translate=null,Action<Form>? preparePicker=null) {
+  Func<string,string> t=translate??(value=>value);
+  var button=new Button {Text=t("Buscar apps de Windows…"),Left=24,Top=176,Width=512,Height=34,FlatStyle=FlatStyle.Flat,BackColor=dark?Color.FromArgb(32,39,49):Color.White,ForeColor=dark?Color.FromArgb(233,240,247):Color.FromArgb(34,47,62)};
+  button.FlatAppearance.BorderColor=dark?Color.FromArgb(105,145,184):Color.FromArgb(0,113,168);
   button.Click+=(_,_)=>{
    using var picker=new Picker(dark,t);
+   preparePicker?.Invoke(picker);
    if(picker.ShowDialog(dialog)!=DialogResult.OK||picker.SelectedApp==null)return;
    target.Text=AppTargets.Prefix+picker.SelectedApp.Id;
    if(string.IsNullOrWhiteSpace(title.Text))title.Text=picker.SelectedApp.Name;

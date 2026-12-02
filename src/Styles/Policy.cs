@@ -58,7 +58,11 @@ public static class StylePolicy {
  public static void Load(object form) {
   IList entries=(IList)Field(form,"entries");string path=(string)Field(form,"dataFile");
   if(!File.Exists(path))return;
-  JsonArray? arr=JsonNode.Parse(File.ReadAllText(path)) as JsonArray;
+  Load(form, File.ReadAllText(path));
+ }
+ public static void Load(object form,string payload) {
+  IList entries=(IList)Field(form,"entries");
+  JsonArray? arr=JsonNode.Parse(payload) as JsonArray;
   if(arr==null || arr.Count!=entries.Count)return;
   for(int i=0;i<arr.Count;i++) {
    object e=entries[i]!;CreationStyle s=State(e);

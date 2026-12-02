@@ -1,0 +1,52 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AssemblyName>AccessShotCore</AssemblyName>
+    <ApplicationIcon>../AccesShot.ico</ApplicationIcon>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <EnableNETAnalyzers>false</EnableNETAnalyzers><NoWarn>$(NoWarn);WFO1000</NoWarn>
+    <AccessShotEdition Condition="'$(AccessShotEdition)' == ''">Free</AccessShotEdition>
+    <AccessShotChannel Condition="'$(AccessShotChannel)' == ''">Portable</AccessShotChannel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(AccessShotChannel)' == 'GitHub'">
+    <DefineConstants>$(DefineConstants);ACCESS_SHOT_GITHUB</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(AccessShotChannel)' == 'GitHub'">
+    <Compile Remove="CanvasLayerMenu.cs;ShootCaption.cs;ShootWindowRegion.cs" />
+  </ItemGroup>
+  <PropertyGroup Condition="'$(AccessShotEdition)' == 'Free'">
+    <DefineConstants>$(DefineConstants);ACCESS_SHOT_FREE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(AccessShotStore)' == 'true'">
+    <DefineConstants>$(DefineConstants);STORE_MSIX</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(AccessShotEdition)' == 'Freemium'">
+    <DefineConstants>$(DefineConstants);ACCESS_SHOT_FREEMIUM</DefineConstants>
+    <EditionArtExclude>../ActionArt/shoot-*.png</EditionArtExclude>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(AccessShotEdition)' == 'Free' and '$(AccessShotChannel)' != 'GitHub'">
+    <EditionArtExclude>../ActionArt/neo-*.png;../ActionArt/shoot-*.png</EditionArtExclude>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(AccessShotEdition)' == 'Pro' or '$(AccessShotEdition)' == 'Premium'">
+    <DefineConstants>$(DefineConstants);ACCESS_SHOT_PRO</DefineConstants>
+  </PropertyGroup>
+  <Target Name="ValidateAccessShotEdition" BeforeTargets="PrepareForBuild" Condition="'$(AccessShotEdition)' != 'Free' and '$(AccessShotEdition)' != 'Freemium' and '$(AccessShotEdition)' != 'Pro' and '$(AccessShotEdition)' != 'Premium'">
+    <Error Text="AccessShotEdition must be Free, Freemium, Pro, or Premium (legacy alias for Pro)." />
+  </Target>
+  <ItemGroup>
+    <Reference Include="AccessShotStyles"><HintPath>..\..\..\src\Styles\bin\Release\net8.0-windows\AccessShotStyles.dll</HintPath></Reference>
+    <Reference Include="AccessShotWindowsApps"><HintPath>..\..\..\src\WindowsApps\bin\Release\net8.0-windows\AccessShotWindowsApps.dll</HintPath></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../../assets/initial-layout.json" LogicalName="AccessShot.InitialLayout.json" />
+    <EmbeddedResource Include="../ActionArt/*.png" Exclude="../ActionArt/deleteMode*.png;../ActionArt/theme-idle.png;../ActionArt/theme-active.png;../ActionArt/neo-modern-active.png;../ActionArt/shoot-idle.png;../ActionArt/shoot-active.png;$(EditionArtExclude)"
+                      LogicalName="AccessShot.ActionArt.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../ActionArt/deleteModeFocus-v17-idle.png" LogicalName="AccessShot.ActionArt.deleteModeFocus-idle.png" />
+    <EmbeddedResource Include="../ActionArt/deleteModeFocus-v17-active.png" LogicalName="AccessShot.ActionArt.deleteModeFocus-active.png" />
+  </ItemGroup>
+</Project>
