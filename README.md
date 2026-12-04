@@ -2,7 +2,8 @@
 
 [Español](README.md) · [English](README.en.md)
 
-![AccesShot](assets/social-preview.png)
+<img width="1280" height="640" alt="social-preview" src="https://github.com/user-attachments/assets/66e6ba4b-566a-40c5-93b3-ecc95e7f08b6" />
+
 
 **Tu PC a un clic y en tu idioma 🥷🏻**
 
