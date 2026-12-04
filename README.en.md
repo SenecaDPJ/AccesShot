@@ -2,7 +2,7 @@
 
 [Español](README.md) · [English](README.en.md)
 
-<img width="1280" height="640" alt="social-preview" src="https://github.com/user-attachments/assets/b396d2e5-5d19-40f7-87c5-320fb81dbadd" />
+![AccesShot for Windows 11 on GitHub and Microsoft Store](assets/social-preview.en.png)
 
 
 **Your PC, one click away, in your language 🥷🏻**
@@ -56,9 +56,18 @@ The GitHub edition starts in FREE and can unlock FREEMIUM using these steps. A P
 
 ## Microsoft Store and PRO
 
-PRO will be available exclusively through Microsoft Store. Its listing is **in certification**; when it is published, we will replace this example URL with the final link:
+**PRO** is available exclusively on Microsoft Store and includes all AccesShot features.
 
-**[AccesShot PRO on Microsoft Store] https://apps.microsoft.com/store/detail/9N3Z2S3MJZR0?cid=DevShareMWAPCB**
+Turn on **SHOOT mode** to use your desktop through AccesShot while keeping your shortcuts visible and usable.
+
+[AccesShot PRO on Microsoft Store](https://apps.microsoft.com/store/detail/9N3Z2S3MJZR0?cid=DevShareMWAPCB)
+
+<img width="1667" height="996" alt="AccesShot PRO with SHOOT mode enabled" src="https://github.com/user-attachments/assets/ac4d82d2-a167-4768-9455-bb66b74b8663" />
+
+Use **REDUCE / EXPAND** to make more room on the canvas.
+
+<img width="1676" height="997" alt="AccesShot PRO with the toolbar expanded" src="https://github.com/user-attachments/assets/80feee2f-49d2-4a58-87a8-2ddc0fd92f4e" />
+<img width="1678" height="996" alt="AccesShot PRO with the toolbar collapsed" src="https://github.com/user-attachments/assets/b36ff91b-0887-4028-a09d-ab3e3c63e59e" />
 
 ## Modern Windows apps
 
