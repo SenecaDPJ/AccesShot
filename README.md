@@ -58,9 +58,8 @@ La edición GitHub llega como FREE y puede desbloquear FREEMIUM mediante ese pro
 
 PRO estará disponible exclusivamente en Microsoft Store. Su ficha está **en certificación**; cuando se publique, sustituiremos esta URL de ejemplo por el enlace definitivo:
 
-**[AccesShot PRO en Microsoft Store — enlace pendiente de publicación](https://apps.microsoft.com/detail/REEMPLAZAR-CON-STORE-ID-PRO)**
-
-Los controles PRO de la edición GitHub informan de que esa función pertenece al canal Microsoft Store. Esta página enlazará a la ficha de PRO una vez publicada; la solicitud FREE/FREEMIUM sigue el procedimiento de TikTok descrito arriba.
+**[AccesShot PRO en Microsoft Store]**
+https://apps.microsoft.com/store/detail/9N3Z2S3MJZR0?cid=DevShareMWAPCB
 
 ## Apps modernas de Windows
 
