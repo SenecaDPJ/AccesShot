@@ -63,6 +63,7 @@ Turning on **SHOOT MODE** will blow your mind 🤯
 Use your desktop right through AccesShot and keep your shortcuts in sight and ready to use!
 
 🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
+
 🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
 
 [AccesShot PRO on Microsoft Store](https://apps.microsoft.com/store/detail/9N3Z2S3MJZR0?cid=DevShareMWAPCB)
