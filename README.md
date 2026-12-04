@@ -63,6 +63,7 @@ Activar **MODO SHOOT** te volará la cabeza 🤯
 ¡Utiliza tu escritorio a través de la aplicación y mantén tus accesos visibles y funcionales!
 
 🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
+🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
 
 **[AccesShot PRO en Microsoft Store]** https://apps.microsoft.com/store/detail/9N3Z2S3MJZR0?cid=DevShareMWAPCB
 
