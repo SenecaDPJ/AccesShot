@@ -58,9 +58,7 @@ The GitHub edition starts in FREE and can unlock FREEMIUM using these steps. A P
 
 PRO will be available exclusively through Microsoft Store. Its listing is **in certification**; when it is published, we will replace this example URL with the final link:
 
-**[AccesShot PRO on Microsoft Store — listing link pending publication](https://apps.microsoft.com/detail/REPLACE-WITH-PRO-STORE-ID)**
-
-PRO controls in the GitHub edition explain that the feature belongs to the Microsoft Store channel. This page will link to the PRO listing once published; FREE/FREEMIUM requests continue to use the TikTok steps above.
+**[AccesShot PRO on Microsoft Store] https://apps.microsoft.com/store/detail/9N3Z2S3MJZR0?cid=DevShareMWAPCB**
 
 ## Modern Windows apps
 
