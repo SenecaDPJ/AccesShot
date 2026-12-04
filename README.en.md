@@ -58,7 +58,11 @@ The GitHub edition starts in FREE and can unlock FREEMIUM using these steps. A P
 
 **PRO** is available exclusively on Microsoft Store and includes all AccesShot features.
 
-Turn on **SHOOT mode** to use your desktop through AccesShot while keeping your shortcuts visible and usable.
+Turning on **SHOOT MODE** will blow your mind 🤯
+
+Use your desktop right through AccesShot and keep your shortcuts in sight and ready to use!
+
+🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
 
 [AccesShot PRO on Microsoft Store](https://apps.microsoft.com/store/detail/9N3Z2S3MJZR0?cid=DevShareMWAPCB)
 
