@@ -44,7 +44,7 @@ The EXE includes its runtime and offers two options: run the app from its folder
 - FREEMIUM adds **NEO** mode, the **extended desktop**, and basic background and text customization with a **16-color palette**.
 - **PRO** features—including alternate or foldable toolbar positions, SHOOT, browser profiles, and advanced layer and rotation tools—are offered exclusively through Microsoft Store; the GitHub EXE does not unlock them.
 
-## From FREE to FREEMIUM
+## From FREE to FREEMIUM version
 
 Request the unlock exclusively by private TikTok message to [@senek777](https://www.tiktok.com/@senek777). The signed code is unique to the installation that requests it.
 
@@ -58,7 +58,7 @@ The GitHub edition starts in FREE and can unlock FREEMIUM using these steps. A P
 
 🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
 
-**PRO** is available exclusively on Microsoft Store and includes all AccesShot features.
+**PRO** is available **exclusively on Microsoft Store** and includes **all AccesShot features**.
 
 🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
 
