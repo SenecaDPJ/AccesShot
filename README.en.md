@@ -1,4 +1,4 @@
-# AccesShot 8.3.1.0
+# AccesShot 8.3.1.1
 
 [Español](README.md) · [English](README.en.md)
 
@@ -16,11 +16,11 @@ AccesShot brings programs, modern Windows apps, and web pages together on a cust
 - 🖥️ Use the canvas with its top toolbar on the main display; FREEMIUM unlocks the extended desktop.
 - 🎨 Choose a light or dark theme; FREEMIUM adds NEO and a basic 16-color palette.
 
-**Windows 11 x64 · Standalone EXE · version 8.3.1.0 · MIT**
+**Windows 11 x64 · Standalone EXE · version 8.3.1.1 · MIT**
 
 ## Download and start
 
-[Download AccesShot 8.3.1.0 (Windows x64 EXE)](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.0/AccessShot-8.3.1.0-Windows-x64.exe) · [SHA-256](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.0/SHA256SUMS_v8.3.1.0.txt) · [Release and notes](https://github.com/SenecaDPJ/AccesShot/releases/tag/v8.3.1.0)
+[Download AccesShot 8.3.1.1 (Windows x64 EXE)](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.1/AccessShot-8.3.1.1-Free-GitHub-Windows-x64.exe) · [SHA-256](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.1/SHA256SUMS_AccessShot-8.3.1.1-Free-GitHub.txt) · [Release and notes](https://github.com/SenecaDPJ/AccesShot/releases/tag/v8.3.1.1)
 
 The EXE includes its runtime and offers two options: run the app from its folder or install it for the current user. System-wide installation is not required.
 
@@ -87,7 +87,7 @@ The app starts in Spanish and can switch to English. The selection is saved for 
 
 ## Project status
 
-Version **8.3.1.0** updates the GitHub distribution from 3.0: it adds a standalone EXE with run or per-user install options, a FREE edition with a signed-code FREEMIUM unlock, and data and backup protection with migration from legacy JSON. See the [release notes](RELEASE_NOTES_8.3.1.0.md) and [changelog](CHANGELOG.md).
+Version **8.3.1.1** corrects window names, the FREEMIUM activation error, the PRO feature destination, and the uninstaller's saved-data message. See the [release notes](RELEASE_NOTES_8.3.1.1.md) and [changelog](CHANGELOG.md). Version 8.3.1.0 introduced the standalone EXE, FREE with signed-code FREEMIUM unlock, and data protection with legacy JSON migration.
 
 ## Author and license
 

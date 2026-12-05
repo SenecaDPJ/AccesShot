@@ -110,7 +110,7 @@ public static class AccessShotVisuals {
  }
  public static void Load(object form,Func<string,string>? translate=null) {
   Func<string,string> t=translate??(value=>value);
-  try {StylePolicy.Load(form);}catch(Exception ex) {MessageBox.Show((IWin32Window)form,string.Format(t("No se pudieron leer los estilos guardados: {0}"),t(ex.Message)),"AccesShot 3.0",MessageBoxButtons.OK,MessageBoxIcon.Warning);}
+  try {StylePolicy.Load(form);}catch(Exception ex) {MessageBox.Show((IWin32Window)form,string.Format(t("No se pudieron leer los estilos guardados: {0}"),t(ex.Message)),"AccesShot 8.3.1.1",MessageBoxButtons.OK,MessageBoxIcon.Warning);}
  }
 }
 

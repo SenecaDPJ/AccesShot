@@ -510,8 +510,8 @@ $startInfo.Arguments = '-NoLogo -NoProfile -NonInteractive -ExecutionPolicy Bypa
 		}
 
 		string prompt = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName.Equals("es", StringComparison.OrdinalIgnoreCase)
-			? "¿Quieres quitar la copia instalada de AccesShot? Tus datos de %APPDATA%\\AccessShot se conservarán."
-			: "Do you want to remove the installed copy of AccesShot? Your %APPDATA%\\AccessShot data will be kept.";
+			? "¿Quieres quitar la copia instalada de AccesShot? Tus datos guardados se conservarán."
+			: "Do you want to remove the installed copy of AccesShot? Your saved data will be kept.";
 		if (MessageBox.Show(prompt, "AccesShot", MessageBoxButtons.YesNo, MessageBoxIcon.Warning, MessageBoxDefaultButton.Button2) != DialogResult.Yes)
 			return true;
 

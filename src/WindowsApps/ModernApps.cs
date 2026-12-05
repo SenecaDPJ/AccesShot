@@ -119,7 +119,7 @@ public static class WindowsAppsPicker {
    status=new(){AutoSize=true,Text=t("Consultando aplicaciones instaladas…")};
    accept=new(){Text=t("Seleccionar"),Width=120,Enabled=false};
    refresh=new(){Text=t("Actualizar"),Width=100};
-   Text=t("Buscar apps de Windows · AccesShot 3.0");Width=800;Height=590;MinimumSize=new Size(660,430);StartPosition=FormStartPosition.CenterParent;Font=new Font("Segoe UI",10);
+   Text=t("Buscar apps de Windows · AccesShot 8.3.1.1");Width=800;Height=590;MinimumSize=new Size(660,430);StartPosition=FormStartPosition.CenterParent;Font=new Font("Segoe UI",10);
    Color bg=dark?Color.FromArgb(20,23,30):Color.FromArgb(235,240,245),fg=dark?Color.FromArgb(237,242,252):Color.FromArgb(28,45,67),surface=dark?Color.FromArgb(32,38,49):Color.White;
    BackColor=bg;ForeColor=fg;search.BackColor=surface;search.ForeColor=fg;list.BackColor=surface;list.ForeColor=fg;
    var layout=new TableLayoutPanel{Dock=DockStyle.Fill,Padding=new Padding(16),ColumnCount=1,RowCount=7};
