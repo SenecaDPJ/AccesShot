@@ -44,7 +44,7 @@ El EXE incluye el runtime y ofrece dos opciones: iniciar la aplicación desde su
 - FREEMIUM añade el modo **NEO**, el **escritorio extendido** y la personalización básica de fondo y texto con una paleta de **16 colores**.
 - Las funciones **PRO** —como posiciones alternativas y plegables de la barra, SHOOT, perfiles de navegador y herramientas avanzadas de capas y giro— se ofrecen exclusivamente en Microsoft Store; el EXE de GitHub no las desbloquea.
 
-## De FREE a FREEMIUM
+## De versión FREE a versión FREEMIUM
 
 El desbloqueo se solicita exclusivamente por mensaje privado en TikTok a [@senek777](https://www.tiktok.com/@senek777). El código firmado es único para la instalación que lo solicita.
 
@@ -54,19 +54,25 @@ El desbloqueo se solicita exclusivamente por mensaje privado en TikTok a [@senek
 
 La edición GitHub llega como FREE y puede desbloquear FREEMIUM mediante ese procedimiento. No se distribuye una edición PRO en GitHub.
 
-## Microsoft Store y PRO
+## Microsoft Store y versión PRO
 
-**PRO** está disponible exclusivamente en Microsoft Store y contiene todas las funcionalidades disponibles para ACCESSHOT.
+🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
+
+**PRO** está disponible **exclusivamente en Microsoft Store** y contiene todas las funcionalidades disponibles para **ACCESSHOT**.
+
+🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
+
+🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
+
+[AccesShot PRO en Microsoft Store](https://apps.microsoft.com/store/detail/9N3Z2S3MJZR0?cid=DevShareMWAPCB)
+
+🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
+
+## MODO SHOOT
 
 Activar **MODO SHOOT** te volará la cabeza 🤯
 
-¡Utiliza tu escritorio a través de la aplicación y mantén tus accesos visibles y funcionales!
-
-🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
-
-🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
-
-**[AccesShot PRO en Microsoft Store]** https://apps.microsoft.com/store/detail/9N3Z2S3MJZR0?cid=DevShareMWAPCB
+¡**Utiliza tu escritorio a través de la aplicación** y mantén tus accesos visibles y funcionales!
 
 <img width="1667" height="996" alt="Captura de pantalla 2026-11-30 152636" src="https://github.com/user-attachments/assets/ac4d82d2-a167-4768-9455-bb66b74b8663" />
 
