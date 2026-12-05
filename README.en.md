@@ -54,22 +54,29 @@ Request the unlock exclusively by private TikTok message to [@senek777](https://
 
 The GitHub edition starts in FREE and can unlock FREEMIUM using these steps. A PRO edition is not distributed on GitHub.
 
-## Microsoft Store and PRO
+## Microsoft Store and PRO version
+
+🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
 
 **PRO** is available exclusively on Microsoft Store and includes all AccesShot features.
 
-Turning on **SHOOT MODE** will blow your mind 🤯
+🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
 
-Use your desktop right through AccesShot and keep your shortcuts in sight and ready to use!
-
-🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
-
-🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
+🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
 
 [AccesShot PRO on Microsoft Store](https://apps.microsoft.com/store/detail/9N3Z2S3MJZR0?cid=DevShareMWAPCB)
 
-<img width="1667" height="996" alt="AccesShot PRO with SHOOT mode enabled" src="https://github.com/user-attachments/assets/ac4d82d2-a167-4768-9455-bb66b74b8663" />
+🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
 
+## SHOOT MODE
+
+Turning on **SHOOT MODE** will blow your mind 🤯
+
+**Use your desktop right through AccesShot** and keep your shortcuts in sight and ready to use!
+
+<img width="1678" height="1000" alt="Captura de pantalla 2026-11-30 152657" src="https://github.com/user-attachments/assets/b3a50a59-a001-490d-bdaf-8d8c493d7599" />
+
+## REDUCE / EXPAND
 Use **REDUCE / EXPAND** to make more room on the canvas.
 
 <img width="1676" height="997" alt="AccesShot PRO with the toolbar expanded" src="https://github.com/user-attachments/assets/80feee2f-49d2-4a58-87a8-2ddc0fd92f4e" />
