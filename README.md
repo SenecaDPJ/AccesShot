@@ -78,7 +78,7 @@ Activar **MODO SHOOT** te volará la cabeza 🤯
 
 ## REDUCIR / AMPLIAR
 Activa **REDUCIR / AMPLIAR** para maximizar el espacio del lienzo
-<img width="1676" height="997" alt="Captura de pantalla 2026-11-30 153756" src="https://github.com/user-attachments/assets/80feee2f-49d2-4a58-87a8-2ddc0fd92f4e" />
+<img width="1678" height="997" alt="Captura de pantalla 2026-11-30 153739" src="https://github.com/user-attachments/assets/910a9a33-da80-4a71-a4c3-f9ca40f6985e" />
 <img width="1678" height="996" alt="Captura de pantalla 2026-11-30 153847" src="https://github.com/user-attachments/assets/b36ff91b-0887-4028-a09d-ab3e3c63e59e" />
 
 ## Apps modernas de Windows
