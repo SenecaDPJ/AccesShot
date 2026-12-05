@@ -56,11 +56,11 @@ La edición GitHub llega como FREE y puede desbloquear FREEMIUM mediante ese pro
 
 ## Microsoft Store y versión PRO
 
-🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
+🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
 
 **PRO** está disponible **exclusivamente en Microsoft Store** y contiene todas las funcionalidades disponibles para **ACCESSHOT**.
 
-🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
+🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫🔫
 
 🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯🎯
 
@@ -76,7 +76,8 @@ Activar **MODO SHOOT** te volará la cabeza 🤯
 
 <img width="1667" height="996" alt="Captura de pantalla 2026-11-30 152636" src="https://github.com/user-attachments/assets/ac4d82d2-a167-4768-9455-bb66b74b8663" />
 
-Activa **REDUCIR/AMPLIAR** para maximizar el espacio del lienzo
+## REDUCIR / AMPLIAR
+Activa **REDUCIR / AMPLIAR** para maximizar el espacio del lienzo
 <img width="1676" height="997" alt="Captura de pantalla 2026-11-30 153756" src="https://github.com/user-attachments/assets/80feee2f-49d2-4a58-87a8-2ddc0fd92f4e" />
 <img width="1678" height="996" alt="Captura de pantalla 2026-11-30 153847" src="https://github.com/user-attachments/assets/b36ff91b-0887-4028-a09d-ab3e3c63e59e" />
 
