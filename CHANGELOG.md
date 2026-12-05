@@ -1,5 +1,13 @@
 # AccesShot — Cambios
 
+## 8.3.1.1 — 2026-12-05
+
+- Actualiza los títulos visibles de búsqueda y estilos a AccesShot 8.3.1.1, en español e inglés.
+- El error de activación identifica AccesShot FREEMIUM.
+- Las funciones PRO abren el producto PRO de Microsoft Store (`9N3Z2S3MJZR0`) con fallback HTTPS al mismo producto.
+- El mensaje del desinstalador dice de forma general que se conservarán los datos guardados, sin señalar una carpeta concreta.
+- EXE: `AccessShot-8.3.1.1-Free-GitHub-Windows-x64.exe` (52,913,732 bytes; SHA-256 `8f474e1b3030a56286a2d05f075c2eb179ab05d7772836db8e54a619ca29f8fe`). Assets: [descarga](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.1/AccessShot-8.3.1.1-Free-GitHub-Windows-x64.exe) y [checksum](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.1/SHA256SUMS_AccessShot-8.3.1.1-Free-GitHub.txt).
+
 ## 8.3.1.0 — 2026-12-02
 
 - EXE autónomo para Windows 11 x64 con opción de instalación para el usuario.

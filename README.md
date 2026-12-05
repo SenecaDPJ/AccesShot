@@ -1,4 +1,4 @@
-# AccesShot 8.3.1.0
+# AccesShot 8.3.1.1
 
 [Español](README.md) · [English](README.en.md)
 
@@ -16,11 +16,11 @@ AccesShot reúne programas, aplicaciones modernas de Windows y páginas web en u
 - 🖥️ Usa el lienzo con la barra superior en la pantalla principal; FREEMIUM desbloquea el escritorio extendido.
 - 🎨 Elige tema claro u oscuro; FREEMIUM añade NEO y una paleta básica de 16 colores.
 
-**Windows 11 x64 · EXE autónomo · versión 8.3.1.0 · MIT**
+**Windows 11 x64 · EXE autónomo · versión 8.3.1.1 · MIT**
 
 ## Descargar e iniciar
 
-[Descargar AccesShot 8.3.1.0 (EXE para Windows x64)](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.0/AccessShot-8.3.1.0-Windows-x64.exe) · [SHA-256](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.0/SHA256SUMS_v8.3.1.0.txt) · [Release y notas](https://github.com/SenecaDPJ/AccesShot/releases/tag/v8.3.1.0)
+[Descargar AccesShot 8.3.1.1 (EXE para Windows x64)](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.1/AccessShot-8.3.1.1-Free-GitHub-Windows-x64.exe) · [SHA-256](https://github.com/SenecaDPJ/AccesShot/releases/download/v8.3.1.1/SHA256SUMS_AccessShot-8.3.1.1-Free-GitHub.txt) · [Release y notas](https://github.com/SenecaDPJ/AccesShot/releases/tag/v8.3.1.1)
 
 El EXE incluye el runtime y ofrece dos opciones: iniciar la aplicación desde su carpeta o instalarla para el usuario actual. No requiere una instalación para todos los usuarios.
 
@@ -86,7 +86,7 @@ La aplicación inicia en español y permite cambiar a inglés. La selección se 
 
 ## Estado del proyecto
 
-La versión **8.3.1.0** actualiza la distribución GitHub desde la 3.0: añade el EXE autónomo con ejecución o instalación por usuario, la edición FREE con desbloqueo FREEMIUM por código firmado, y protección de datos y copias con migración desde JSON legado. Consulta las [notas de la versión](RELEASE_NOTES_8.3.1.0.md) y el [historial de cambios](CHANGELOG.md).
+La versión **8.3.1.1** corrige los nombres de ventanas, el mensaje de activación FREEMIUM, el destino de las funciones PRO y el texto de conservación de datos del desinstalador. Consulta las [notas de la versión](RELEASE_NOTES_8.3.1.1.md) y el [historial de cambios](CHANGELOG.md). La versión 8.3.1.0 incorporó el EXE autónomo, la edición FREE con desbloqueo FREEMIUM por código firmado y la protección de datos con migración desde JSON legado.
 
 ## Autoría y licencia
 

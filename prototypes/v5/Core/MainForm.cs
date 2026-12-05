@@ -15,7 +15,7 @@ namespace AccessShot;
 
 internal sealed partial class MainForm : Form
 {
-	private const string AppDisplayName = "AccesShot 8.3.1.0";
+	private const string AppDisplayName = "AccesShot 8.3.1.1";
 	[CompilerGenerated]
 	private sealed class _003C_003Ec__DisplayClass30_0
 	{
@@ -650,7 +650,7 @@ internal sealed partial class MainForm : Form
 			{
 				string message = reason == "installation"
 					? T("El código pertenece a otra instalación.")
-					: T("El código no es válido para AccesShot GitHub.");
+					: T("El código no es válido para AccesShot FREEMIUM.");
 				MessageBox.Show(dialog, message, T("Activar FREEMIUM"), MessageBoxButtons.OK, MessageBoxIcon.Warning);
 				return;
 			}
@@ -679,10 +679,10 @@ internal sealed partial class MainForm : Form
 
 	private void ShowGitHubStorePrompt(IWin32Window? owner)
 	{
-		string message = T("Las funciones PRO solo están disponibles en Microsoft Store. La ficha FREE estará disponible allí cuando se publique. ¿Abrir Microsoft Store?");
+		string message = T("Las funciones PRO están disponibles en AccesShot PRO en Microsoft Store. ¿Abrir la ficha de AccesShot PRO?");
 		if (MessageBox.Show(owner ?? this, message, T(AppDisplayName), MessageBoxButtons.YesNo, MessageBoxIcon.Information,
 			MessageBoxDefaultButton.Button2) != DialogResult.Yes) return;
-		OpenExternalUrl("ms-windows-store://pdp/?ProductId=9NHFVHN6VWQB", "https://apps.microsoft.com/detail/9NHFVHN6VWQB");
+		OpenExternalUrl("ms-windows-store://pdp/?ProductId=9N3Z2S3MJZR0", "https://apps.microsoft.com/detail/9N3Z2S3MJZR0");
 	}
 
 	private static void OpenExternalUrl(string primaryUrl, string fallbackUrl)
